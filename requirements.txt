@@ -1,0 +1,10 @@
+# Core dependencies for PDF table extraction
+camelot-py[cv]>=0.11.0
+pandas>=2.0.0
+
+# Required by camelot for image processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# PDF parsing
+pdfminer.six>=20221105

@@ -1,0 +1,9 @@
+- If you have a table in  the pdf 
+    trying to parse the pdf 
+    cant parse the table and the pages
+
+- Track the number of tables in a page instead of treating each table as a single section
+    number of tables in one pages
+
+- Save my log files and also help the user to understand what parameters to pass in the terminal
+
